@@ -1,0 +1,32 @@
+{
+  "name": "retirement-finance",
+  "version": "1.0.0",
+  "description": "Retirement planning remains a critical challenge in emerging markets, where individual savings",
+  "homepage": "https://github.com/crazylazycode/retirement-finance#readme",
+  "bugs": {
+    "url": "https://github.com/crazylazycode/retirement-finance/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crazylazycode/retirement-finance.git"
+  },
+  "license": "ISC",
+  "author": "Akash Yadav",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "nodemon src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
